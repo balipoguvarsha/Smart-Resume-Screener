@@ -1,0 +1,12 @@
+{
+  "senior_backend_engineer": {
+    "title": "Senior Python Backend Engineer",
+    "department": "Core Platform Engineering",
+    "text": "Position: Senior Python Backend Engineer\nDepartment: Platform Engineering\nLocation: Remote / Hybrid\n\nAbout the Role:\nWe are seeking an experienced Senior Backend Engineer to architect, build, and scale our high-throughput distributed microservices. You will work with a modern cloud stack, collaborate with cross-functional teams, and own the design of resilient backend APIs and relational database architectures.\n\nRequired Qualifications:\n- 4+ years of professional software development experience in Python.\n- Strong hands-on proficiency with modern Python frameworks such as FastAPI, Django, or Flask.\n- Deep expertise in relational databases (PostgreSQL, MySQL) including query optimization and schema design.\n- Practical experience with containerization technologies (Docker) and container orchestration.\n- Proven experience designing and documenting RESTful APIs.\n- Solid understanding of automated testing (pytest) and CI/CD workflows (GitHub Actions / GitLab).\n\nPreferred Qualifications:\n- Experience with in-memory caching solutions (Redis) and message brokers (Kafka/RabbitMQ).\n- Familiarity with cloud platforms (AWS, GCP) and infrastructure as code.\n- Knowledge of Kubernetes and microservices system design.\n- Bachelor's or Master's degree in Computer Science, Software Engineering, or equivalent experience.\n\nKey Responsibilities:\n- Design, implement, and maintain scalable, secure, and resilient backend services.\n- Optimize database performance, query latency, and data consistency.\n- Write clean, modular, and well-tested code following best engineering practices.\n- Participate in architectural reviews and mentor junior engineering peers."
+  },
+  "fullstack_engineer": {
+    "title": "Full Stack Software Engineer",
+    "department": "Product Engineering",
+    "text": "Position: Full Stack Software Engineer\nDepartment: Product Engineering\n\nWe are looking for a versatile Full Stack Developer to build end-to-end customer-facing applications.\n\nRequired Qualifications:\n- 3+ years experience with React and modern JavaScript / TypeScript.\n- Strong backend experience with Python or Node.js.\n- Solid experience with relational databases (SQL / PostgreSQL).\n- Experience working with REST APIs and Git version control.\n\nPreferred Qualifications:\n- Experience with Docker and CI/CD pipelines.\n- Familiarity with Tailwind CSS and modern UI component design."
+  }
+}
